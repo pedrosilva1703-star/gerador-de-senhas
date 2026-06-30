@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio FX Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="rack-unit">
+        <header class="rack-panel-header">
+            <h2>KEY-SYNTH // MODEL-10</h2>
+            <div class="rack-screws"><span></span><span></span></div>
+        </header>
+
+        <div class="rack-display">
+            <span class="display-label">OUTPUT_SIGNAL:</span>
+            <input type="text" id="fx-output" readonly value="..." placeholder="NO_SIGNAL">
+        </div>
+
+        <div class="rack-body">
+            <div class="rack-row">
+                <span class="rack-section-title">FREQ_LENGTH</span>
+                <div class="rack-stepper">
+                    <button id="fx-btn-down" class="btn-rack-square">-</button>
+                    <span id="fx-txt-val">12</span>
+                    <button id="fx-btn-up" class="btn-rack-square">+</button>
+                </div>
+            </div>
+
+            <div class="rack-toggle-grid">
+                <label class="toggle-block">
+                    <input type="checkbox" id="fx-chk-u" checked>
+                    <div class="toggle-button"><span>UPPER</span></div>
+                </label>
+                <label class="toggle-block">
+                    <input type="checkbox" id="fx-chk-l" checked>
+                    <div class="toggle-button"><span>LOWER</span></div>
+                </label>
+                <label class="toggle-block">
+                    <input type="checkbox" id="fx-chk-n">
+                    <div class="toggle-button"><span>NUM_PAD</span></div>
+                </label>
+                <label class="toggle-block">
+                    <input type="checkbox" id="fx-chk-s">
+                    <div class="toggle-button"><span>SYM_FX</span></div>
+                </label>
+            </div>
+
+            <div class="rack-vu-meter" id="fx-vu-box">
+                <div class="vu-title">SIGNAL_INTEGRITY: <span id="fx-txt-status">STANDBY</span></div>
+                <div class="vu-leds">
+                    <span class="led"></span>
+                    <span class="led"></span>
+                    <span class="led"></span>
+                    <span class="led"></span>
+                </div>
+                <p id="fx-txt-desc">Aguardando alimentação de dados externos...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
